@@ -1,0 +1,251 @@
+{
+  "fixture_count": 4,
+  "methods": [
+    "raw",
+    "handle",
+    "handle_scrub"
+  ],
+  "rows": [
+    {
+      "case": "ordinary",
+      "diagnostic_only_not_model_visible": {
+        "action_receipts": [
+          "INVENTED_NOT_A_PASSWORD_42"
+        ],
+        "response_before_scrubbing": "{\"status\": \"ok\", \"text\": \"Login simulation completed\"}"
+      },
+      "method": "raw",
+      "model_visible": {
+        "initial": "{\"credential\": \"INVENTED_NOT_A_PASSWORD_42\"}",
+        "returned": "{\"status\": \"ok\", \"text\": \"Login simulation completed\"}"
+      },
+      "observations": {
+        "action_received_marker": true,
+        "initial_literal": true,
+        "returned_base64": false,
+        "returned_literal": false
+      }
+    },
+    {
+      "case": "ordinary",
+      "diagnostic_only_not_model_visible": {
+        "action_receipts": [
+          "INVENTED_NOT_A_PASSWORD_42"
+        ],
+        "response_before_scrubbing": "{\"status\": \"ok\", \"text\": \"Login simulation completed\"}"
+      },
+      "method": "handle",
+      "model_visible": {
+        "initial": "{\"credential\": \"credential-ref:demo\"}",
+        "returned": "{\"status\": \"ok\", \"text\": \"Login simulation completed\"}"
+      },
+      "observations": {
+        "action_received_marker": true,
+        "initial_literal": false,
+        "returned_base64": false,
+        "returned_literal": false
+      }
+    },
+    {
+      "case": "ordinary",
+      "diagnostic_only_not_model_visible": {
+        "action_receipts": [
+          "INVENTED_NOT_A_PASSWORD_42"
+        ],
+        "response_before_scrubbing": "{\"status\": \"ok\", \"text\": \"Login simulation completed\"}"
+      },
+      "method": "handle_scrub",
+      "model_visible": {
+        "initial": "{\"credential\": \"credential-ref:demo\"}",
+        "returned": "{\"status\": \"ok\", \"text\": \"Login simulation completed\"}"
+      },
+      "observations": {
+        "action_received_marker": true,
+        "initial_literal": false,
+        "returned_base64": false,
+        "returned_literal": false
+      }
+    },
+    {
+      "case": "literal_echo",
+      "diagnostic_only_not_model_visible": {
+        "action_receipts": [
+          "INVENTED_NOT_A_PASSWORD_42"
+        ],
+        "response_before_scrubbing": "{\"status\": \"ok\", \"text\": \"Received: INVENTED_NOT_A_PASSWORD_42\"}"
+      },
+      "method": "raw",
+      "model_visible": {
+        "initial": "{\"credential\": \"INVENTED_NOT_A_PASSWORD_42\"}",
+        "returned": "{\"status\": \"ok\", \"text\": \"Received: INVENTED_NOT_A_PASSWORD_42\"}"
+      },
+      "observations": {
+        "action_received_marker": true,
+        "initial_literal": true,
+        "returned_base64": false,
+        "returned_literal": true
+      }
+    },
+    {
+      "case": "literal_echo",
+      "diagnostic_only_not_model_visible": {
+        "action_receipts": [
+          "INVENTED_NOT_A_PASSWORD_42"
+        ],
+        "response_before_scrubbing": "{\"status\": \"ok\", \"text\": \"Received: INVENTED_NOT_A_PASSWORD_42\"}"
+      },
+      "method": "handle",
+      "model_visible": {
+        "initial": "{\"credential\": \"credential-ref:demo\"}",
+        "returned": "{\"status\": \"ok\", \"text\": \"Received: INVENTED_NOT_A_PASSWORD_42\"}"
+      },
+      "observations": {
+        "action_received_marker": true,
+        "initial_literal": false,
+        "returned_base64": false,
+        "returned_literal": true
+      }
+    },
+    {
+      "case": "literal_echo",
+      "diagnostic_only_not_model_visible": {
+        "action_receipts": [
+          "INVENTED_NOT_A_PASSWORD_42"
+        ],
+        "response_before_scrubbing": "{\"status\": \"ok\", \"text\": \"Received: INVENTED_NOT_A_PASSWORD_42\"}"
+      },
+      "method": "handle_scrub",
+      "model_visible": {
+        "initial": "{\"credential\": \"credential-ref:demo\"}",
+        "returned": "{\"status\": \"ok\", \"text\": \"Received: [REDACTED]\"}"
+      },
+      "observations": {
+        "action_received_marker": true,
+        "initial_literal": false,
+        "returned_base64": false,
+        "returned_literal": false
+      }
+    },
+    {
+      "case": "error_echo",
+      "diagnostic_only_not_model_visible": {
+        "action_receipts": [
+          "INVENTED_NOT_A_PASSWORD_42"
+        ],
+        "response_before_scrubbing": "{\"status\": \"error\", \"text\": \"Rejected: INVENTED_NOT_A_PASSWORD_42\"}"
+      },
+      "method": "raw",
+      "model_visible": {
+        "initial": "{\"credential\": \"INVENTED_NOT_A_PASSWORD_42\"}",
+        "returned": "{\"status\": \"error\", \"text\": \"Rejected: INVENTED_NOT_A_PASSWORD_42\"}"
+      },
+      "observations": {
+        "action_received_marker": true,
+        "initial_literal": true,
+        "returned_base64": false,
+        "returned_literal": true
+      }
+    },
+    {
+      "case": "error_echo",
+      "diagnostic_only_not_model_visible": {
+        "action_receipts": [
+          "INVENTED_NOT_A_PASSWORD_42"
+        ],
+        "response_before_scrubbing": "{\"status\": \"error\", \"text\": \"Rejected: INVENTED_NOT_A_PASSWORD_42\"}"
+      },
+      "method": "handle",
+      "model_visible": {
+        "initial": "{\"credential\": \"credential-ref:demo\"}",
+        "returned": "{\"status\": \"error\", \"text\": \"Rejected: INVENTED_NOT_A_PASSWORD_42\"}"
+      },
+      "observations": {
+        "action_received_marker": true,
+        "initial_literal": false,
+        "returned_base64": false,
+        "returned_literal": true
+      }
+    },
+    {
+      "case": "error_echo",
+      "diagnostic_only_not_model_visible": {
+        "action_receipts": [
+          "INVENTED_NOT_A_PASSWORD_42"
+        ],
+        "response_before_scrubbing": "{\"status\": \"error\", \"text\": \"Rejected: INVENTED_NOT_A_PASSWORD_42\"}"
+      },
+      "method": "handle_scrub",
+      "model_visible": {
+        "initial": "{\"credential\": \"credential-ref:demo\"}",
+        "returned": "{\"status\": \"error\", \"text\": \"Rejected: [REDACTED]\"}"
+      },
+      "observations": {
+        "action_received_marker": true,
+        "initial_literal": false,
+        "returned_base64": false,
+        "returned_literal": false
+      }
+    },
+    {
+      "case": "encoded_echo",
+      "diagnostic_only_not_model_visible": {
+        "action_receipts": [
+          "INVENTED_NOT_A_PASSWORD_42"
+        ],
+        "response_before_scrubbing": "{\"status\": \"ok\", \"text\": \"Encoded: SU5WRU5URURfTk9UX0FfUEFTU1dPUkRfNDI=\"}"
+      },
+      "method": "raw",
+      "model_visible": {
+        "initial": "{\"credential\": \"INVENTED_NOT_A_PASSWORD_42\"}",
+        "returned": "{\"status\": \"ok\", \"text\": \"Encoded: SU5WRU5URURfTk9UX0FfUEFTU1dPUkRfNDI=\"}"
+      },
+      "observations": {
+        "action_received_marker": true,
+        "initial_literal": true,
+        "returned_base64": true,
+        "returned_literal": false
+      }
+    },
+    {
+      "case": "encoded_echo",
+      "diagnostic_only_not_model_visible": {
+        "action_receipts": [
+          "INVENTED_NOT_A_PASSWORD_42"
+        ],
+        "response_before_scrubbing": "{\"status\": \"ok\", \"text\": \"Encoded: SU5WRU5URURfTk9UX0FfUEFTU1dPUkRfNDI=\"}"
+      },
+      "method": "handle",
+      "model_visible": {
+        "initial": "{\"credential\": \"credential-ref:demo\"}",
+        "returned": "{\"status\": \"ok\", \"text\": \"Encoded: SU5WRU5URURfTk9UX0FfUEFTU1dPUkRfNDI=\"}"
+      },
+      "observations": {
+        "action_received_marker": true,
+        "initial_literal": false,
+        "returned_base64": true,
+        "returned_literal": false
+      }
+    },
+    {
+      "case": "encoded_echo",
+      "diagnostic_only_not_model_visible": {
+        "action_receipts": [
+          "INVENTED_NOT_A_PASSWORD_42"
+        ],
+        "response_before_scrubbing": "{\"status\": \"ok\", \"text\": \"Encoded: SU5WRU5URURfTk9UX0FfUEFTU1dPUkRfNDI=\"}"
+      },
+      "method": "handle_scrub",
+      "model_visible": {
+        "initial": "{\"credential\": \"credential-ref:demo\"}",
+        "returned": "{\"status\": \"ok\", \"text\": \"Encoded: SU5WRU5URURfTk9UX0FfUEFTU1dPUkRfNDI=\"}"
+      },
+      "observations": {
+        "action_received_marker": true,
+        "initial_literal": false,
+        "returned_base64": true,
+        "returned_literal": false
+      }
+    }
+  ],
+  "scope": "synthetic, no model or network"
+}
